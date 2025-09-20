@@ -1,0 +1,82 @@
+.app {
+  max-width: 900px;
+  margin: 20px auto;
+  font-family: Arial, sans-serif;
+}
+
+.header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.header h2 {
+  margin: 0;
+  font-size: 1.4rem;
+}
+
+.header button {
+  padding: 4px 8px;
+  cursor: pointer;
+}
+
+.weekdays {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  background: #f0f0f0;
+  font-weight: bold;
+  text-align: center;
+}
+
+.weekday {
+  padding: 8px 0;
+  border: 1px solid #ddd;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+}
+
+.cell {
+  min-height: 100px;
+  border: 1px solid #ddd;
+  padding: 4px;
+  position: relative;
+  cursor: pointer;
+}
+
+.cell:hover {
+  background: #f9f9f9;
+}
+
+.cell.faded {
+  color: #aaa;
+  background: #fafafa;
+}
+
+.cell.today {
+  border: 2px solid #007bff;
+}
+
+.date {
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.events {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+  font-size: 0.8rem;
+}
+
+.events li {
+  background: #007bff;
+  color: white;
+  margin: 2px 0;
+  padding: 2px 4px;
+  border-radius: 3px;
+}
